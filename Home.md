@@ -7,7 +7,7 @@ _NOTE: If you find or have any issues in the documentation, please open a new is
 [trzr/Blender-CM3D2-BoneUtil](https://github.com/trzr/Blender-CM3D2-BoneUtil). 
 
 
-# COM3D2 Bone Tutorials
+# Bone Tutorials
 Help regarding the structure of bones in COM3D2.
 
 ### Exporting Bones
@@ -18,8 +18,18 @@ How to make / customize models with bones that wiggle and jiggle!
 
 
 
-# Blender Script Tutorials
+# Script Tutorials
 Help regarding the use of scripts in this repository.
 
-### COM3D2 Blender Bone Sliders
-This script replicates the effects
+### Blender COM3D2 Body Sliders
+Replicates the effects of the in game body sliders.
+
+
+
+# Cumulative Tutorials
+Tutorials describing how to link multiple tools to create a COM3D2 mod.
+
+### Meido-ify a Character
+How to quickly and accurately import a non-CM3D2 character into COM3D2
+using the body sliders script.
+
