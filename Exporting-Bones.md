@@ -1,6 +1,6 @@
 Maybe I'll add more here, but for now here are the plugins' tutorials.
 
-### [Converter BoneData (Japanese)](https://github.com/CM3D2user/Blender-CM3D2-Converter#%E3%83%9C%E3%83%BC%E3%83%B3)
+### [Converter BoneData (Japanese)](https://github.com/trzr/Blender-CM3D2-Converter#%E3%83%9C%E3%83%BC%E3%83%B3)
 
 ### [BoneUtil BoneDataImport (Japanese)](https://github.com/trzr/Blender-CM3D2-BoneUtil/wiki/BoneDataImport)
 
