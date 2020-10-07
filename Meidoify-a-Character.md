@@ -11,7 +11,7 @@ _Character_ refers the the non-CM3D2 model that you want to import, and _CM3D2 b
 * Get you non-CM3D2 Character in the same scene, and make sure that it matches the 1 unit = 1 meter scale. (You may be able to look up the character's cannon height if you're not sure what it should be)
 
 ### Step 2: Setup the Armatures
-* Select the CM3D2 Body model and run `COM3D2 BoneMorph.py`
+* Select the CM3D2 Body model and run [`COM3D2 BoneMorph.py`](https://github.com/luvoid/COM3D2-All-Bout-Bones/blob/main/Scripts/COM3D2%20BoneMorph.py)
 * It may complain about missing bones or properties, so try adding those manually.
 * Try and pose the character so that it is similar to the "motorcycle" pose of the CM3D2 body, but not to much as this needs fine tuning later.
 
@@ -26,7 +26,7 @@ _Character_ refers the the non-CM3D2 model that you want to import, and _CM3D2 b
 * First, apply the armature-mesh-modifier all of the character's meshes (make a copy of the object first).
 * Then, apply the current pose of the character as it's new rest pose.
 * Repeat the previous sub-steps for the CM3D2 body, but also apply it's shapekeys (make a copy of the object first, it is needed later).
-* Next the vertex groups need to be transferred from the CM3D2 body to the character. This can be done the old fashion way, or using CM3D2-Converter, or using `COM3D2 Referenced Vertex Weight Transfer.py`.
+* Next the vertex groups need to be transferred from the CM3D2 body to the character. This can be done the old fashion way, or using CM3D2-Converter, or using [`COM3D2 Referenced Vertex Weight Transfer.py`](https://github.com/luvoid/COM3D2-All-Bout-Bones/blob/main/Scripts/COM3D2%20Referenced%20Vertex%20Weight%20Transfer.py).
 * Insert usage of `COM3D2 Referenced Vertex Weight Transfer.py` here.
 * Join (`Ctrl J`) the copy of the character into the CM3D2 body to become what will now be referred to as the _CM3D2 Character_. 
 * Make sure to add new armature-mesh-modifiers into both of the new meshes.
@@ -56,7 +56,7 @@ Now is the time to clean vertex groups and shape keys. If something was morphed 
 ### Step 8: Apply
 * Apply the armature-mesh-modifier to the CM3D2 character mesh, and the rest pose to a copy of the CM3D2 armature. This is similar to steps 4.1-4.2.
 * Add a new armature-mesh-modifier to the CM3D2 character mesh.
-* Remove `_SCL_` from all the vertex groups (done easily with `COM3D2 Cleanup _SCL_ groups.py`), except the ones you need to keep for your [Scaling Bones: Step 3](https://github.com/luvoid/COM3D2-All-Bout-Bones/wiki/Scaling-Bones#step-3-edit-the-bone-data) which you should also do now. 
+* Remove `_SCL_` from all the vertex groups (done easily with [`COM3D2 Cleanup _SCL_ groups.py`](https://github.com/luvoid/COM3D2-All-Bout-Bones/blob/main/Scripts/COM3D2%20Cleanup%20_SCL_%20groups.py)), except the ones you need to keep for your [Scaling Bones: Step 3](https://github.com/luvoid/COM3D2-All-Bout-Bones/wiki/Scaling-Bones#step-3-edit-the-bone-data) which you should also do now. 
 * Use BoneUtil to add any custom bones to the bone data.
 * Fix any shapekeys as needed. Try and make a shapekey of CM3D2 Character for every non-zero shapekey in the CM3D2 Body first that shapes it to match the zeros of their respective CM3D2 body shapekeys, and then CM3D2 Converter's shapekey scaling tool to get a new shapekey where _newSk_ = _Sk_ * ((_bodySkMax_-_bodySkValue_)/_bodySkMax_ + 1) and update the basis so that _newBasis_ = _Basis_ - _Sk_
 
