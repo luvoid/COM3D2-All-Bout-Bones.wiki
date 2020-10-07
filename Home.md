@@ -16,6 +16,8 @@ How to make / customize models with bones!
 ### [Dynamic Bones](https://github.com/luvoid/COM3D2-All-Bout-Bones/wiki/Dynamic-Bones)
 How to make / customize models with bones that wiggle and jiggle!
 
+### Scaled Bones
+How to ensure bones scaled correctly with the body.
 
 
 # Script Tutorials
