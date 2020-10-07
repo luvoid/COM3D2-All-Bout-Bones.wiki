@@ -10,13 +10,13 @@ _NOTE: If you find or have any issues in the documentation, please open a new is
 # Bone Tutorials
 Help regarding the structure of bones in COM3D2.
 
-### Exporting Bones
+### [Exporting Bones](https://github.com/luvoid/COM3D2-All-Bout-Bones/wiki/Exporting-Bones)
 How to make / customize models with bones!
 
 ### [Dynamic Bones](https://github.com/luvoid/COM3D2-All-Bout-Bones/wiki/Dynamic-Bones)
 How to make / customize models with bones that wiggle and jiggle!
 
-### Scaled Bones
+### [Scaling Bones](https://github.com/luvoid/COM3D2-All-Bout-Bones/wiki/Scaling-Bones)
 How to ensure bones scaled correctly with the body.
 
 
