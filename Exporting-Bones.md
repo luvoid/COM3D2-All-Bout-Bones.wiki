@@ -1,0 +1,7 @@
+### [Converter BoneData (Japanese)](https://github.com/CM3D2user/Blender-CM3D2-Converter#%E3%83%9C%E3%83%BC%E3%83%B3)
+
+### [BoneUtil BoneDataImport (Japanese)](https://github.com/trzr/Blender-CM3D2-BoneUtil/wiki/BoneDataImport)
+
+(The following may only apply in Blender 2.8+)
+
+Be aware that Blender-CM3D2-Converter will give the blender bones an incorrect roll, so if you then use BoneUtil to update the BoneData of imported bones, using the blender bones, or simply export using the armature, your model may load into COM3D2 with twisted limbs. 
