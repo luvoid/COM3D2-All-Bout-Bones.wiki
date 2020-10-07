@@ -8,7 +8,6 @@ _NOTE: If you find or have any issues in the documentation, please open a new is
 
 
 # Bone Tutorials
-Help regarding the structure of bones in COM3D2.
 
 ### [Exporting Bones](https://github.com/luvoid/COM3D2-All-Bout-Bones/wiki/Exporting-Bones)
 How to make / customize models with bones!
