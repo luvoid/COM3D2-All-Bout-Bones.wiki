@@ -16,7 +16,7 @@ How to make / customize models with bones!
 How to make / customize models with bones that wiggle and jiggle!
 
 ### [Scaling Bones](https://github.com/luvoid/COM3D2-All-Bout-Bones/wiki/Scaling-Bones)
-How to ensure bones scaled correctly with the body.
+How to ensure bones are scaled correctly with the body.
 
 
 # Script Tutorials
