@@ -18,7 +18,7 @@ If there case above is not met, then some default file will be loaded.
 ### Skirt Bones
 Skirt bones contain `Skirt` somewhere in their name, and their physics are described by a .psk file that is selected following the same rules as yure bones.
 
-There must be between 12-24 "branches" of skirt bones, otherwise there will be an error. the first skirt bone in each branch must be include `_A_`.
+There must be between 12-24 "branches" of skirt bones, otherwise there will be an error. The first skirt bone in each branch must include `_A_` in its name.
 
 ## Organization / Discrepancies
 **All descendants of the first yure bone's parent will become dynamic bones.** If there are multiple yure branches, you can make sure they all become dynamic by adding a "dummy" yure bone to their first common ancestor. Keep in mind, all descendants of that ancestor will become dynamic though. This means that you cannot put bracelets with dangling jewels on each wrist. Either only one will become dynamic, or if you put a "dummy" yure bone in the top spine bone, then the arms and head will flop around too.
