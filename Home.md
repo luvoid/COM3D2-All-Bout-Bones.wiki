@@ -13,7 +13,7 @@ Help regarding the structure of bones in COM3D2.
 ### Exporting Bones
 How to make / customize models with bones!
 
-### Jiggle Bones
+### Dynamic Bones
 How to make / customize models with bones that wiggle and jiggle!
 
 
