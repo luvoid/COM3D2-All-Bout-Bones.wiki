@@ -4,5 +4,5 @@ If you are trying to add movement that is not necessarily dependent on gravity o
 
 ## Types of Dynamic Bones
 There are primarily 2 types of dynamic bones: yure bones and skirt bones.
-* Skirt bones are used for, well, skirts (and sometimes things like sword sheaths on the hip.)
-* Yure bones are used for almost everything else, including hair, scarfs, jewelry, etc.
+* **Skirt **bones are used for, well, skirts (and sometimes things like sword sheaths on the hip.)
+* **Yure **bones are used for almost everything else, including hair, scarfs, jewelry, etc.
