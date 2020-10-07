@@ -1,4 +1,4 @@
-# **COM3D2: All 'Bout Bones** Wiki
+# _COM3D2: All 'Bout Bones_ Wiki
 _NOTE: If you find or have any issues in the documentation, please open a new issue._
 
 ### Helpful Blender Plugins:
