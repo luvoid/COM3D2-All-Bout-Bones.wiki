@@ -25,9 +25,11 @@ How to ensure bones are scaled correctly with the body.
 
 
 # Scripts
-### Blender COM3D2 Body Sliders
+### [`COM3D2 BoneMorph.py`](https://github.com/luvoid/COM3D2-All-Bout-Bones/blob/main/Scripts/COM3D2%20BoneMorph.py)
 Replicates the effects of the in game body sliders.
 
+### [`COM3D2 Cleanup _SCL_ groups.py`](https://github.com/luvoid/COM3D2-All-Bout-Bones/blob/main/Scripts/COM3D2%20Cleanup%20_SCL_%20groups.py)
+Remove any _SCL_ bones left over from `COM3D2 BoneMorph.py`.
 
-
-
+### [`COM3D2 Referenced Vertex Weight Transfer.py`](https://github.com/luvoid/COM3D2-All-Bout-Bones/blob/main/Scripts/COM3D2%20Referenced%20Vertex%20Weight%20Transfer.py)
+Enhances vertex weight transfer by using preexisting vertex groups on the target mesh.
