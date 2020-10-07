@@ -1,5 +1,6 @@
 Dynamic bones are bones in COM3D2 that have simulated physics (commonly used for skirts and hair)
-_If you are trying to add movement that is not necessarily dependent on gravity or physics (like wings or tails), then you may want to use an animated model instead._
+
+If you are trying to add movement that is not necessarily dependent on gravity or physics (like wings or tails), then you may want to use an animated model instead.
 
 ## Types of Dynamic Bones
 There are primarily 2 types of dynamic bones: yure bones and skirt bones.
