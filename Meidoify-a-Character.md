@@ -1,3 +1,5 @@
+# Meido-ify a Character
+
 **NOTE: I haven't really tested this in many scenarios yet, so you may have to manually create certain properties, bones, etc, for the script to work right**
 
 This is a more **advance** technique. You need to be more familiar with CM3D2 modding and blender to follow this.
